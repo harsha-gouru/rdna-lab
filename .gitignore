@@ -1,0 +1,8 @@
+build/
+.cache/
+checkpoints/
+data/
+*.spv
+*.bin
+*.safetensors
+.env
